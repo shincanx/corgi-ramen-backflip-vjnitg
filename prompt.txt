@@ -1,0 +1,21 @@
+Slug: u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8
+Bounty title: Corgi Astronaut Slurping Ramen in Zero Gravity
+Deadline: 2026-12-23T16:45:00Z
+Entry title: Backflip Slurp: Noodle Scarf Over Earth
+
+Brief: The program writes ONE PNG image, 1024x1024, at most 1 MiB, to
+$MAKEFUN_OUTPUT_DIR/entry.png. One original picture of a cheerful corgi
+dog in a tiny astronaut spacesuit, floating in zero gravity beside a
+window overlooking Earth while it tries to eat instant ramen noodles
+with chopsticks. Judged pairwise on: showing that whole scene, how
+funny the moment is, the charm of the corgi, visual craft, and
+inventiveness. The dog, the noodle cup and Earth must be easy to find
+at a glance; clutter for its own sake does not count.
+
+Chosen concept: the corgi caught mid-backflip, stubby legs kicking, an
+escaping red ramen cup above it, glossy noodles wrapping once around
+its belly like a silly scarf before reaching its slurping mouth, while
+a halved egg, narutomaki slice, green onion rings and broth droplets
+orbit it like tiny planets. One huge round window fills the background
+with bright blue Earth, so corgi, cup, chopsticks, window and Earth
+all read at thumbnail size.
